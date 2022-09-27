@@ -4,4 +4,4 @@ Core Module Register Map Version Q
 
 **SNMP MIB**: SNMP is V2. Note that MIBs are largely restricted to 
 
-**REST API**: When using the API it is suggested that the latest version of firmware be utilized to ensure compatibility. 
+**REST API**: When using the API it is suggested that the latest version of firmware be utilized to ensure compatibility. [REST API](https://github.com/IncuSense/PublicDocuments/blob/master/REST%20JSON%20API%20(2).txt)
